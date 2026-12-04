@@ -66,7 +66,7 @@ exec wl-paste --type image --watch cliphist store
 # Example configuration:
 
    input type:touchpad {
-       events disabled
+       events enabled
        dwt enabled
        tap enabled
        natural_scroll enabled
@@ -101,7 +101,7 @@ exec wl-paste --type image --watch cliphist store
 
     # Start your launcher
     # bindsym $mod+d exec ~/.config/rofi/scripts/launcher_t1
-    bindsym $mod+d exec rofi -show drun -theme ~/.config/rofi/launchers/type-1/style-5.rasi
+    bindsym $mod+d exec rofi -show drun -theme ~/.config/rofi/launchers/type-1/style-5-kanagawa.rasi
 
     # Start your menu e.g. shutdown, reboot
     bindsym $mod+i exec ~/.config/rofi/scripts/powermenu_t1
@@ -146,7 +146,7 @@ exec wl-paste --type image --watch cliphist store
 
     # Cliphist
     # $mod+Shift+v
-    bindsym $mod+Shift+m exec cliphist list | rofi -dmenu -theme ~/.config/rofi/launchers/type-1/style-7.rasi | cliphist decode | wl-copy
+    bindsym $mod+Shift+m exec cliphist list | rofi -dmenu -theme ~/.config/rofi/launchers/type-1/style-7-kanagawa.rasi | cliphist decode | wl-copy
 
 
 

@@ -20,7 +20,7 @@ configuration {
 }
 
 /*****----- Global Properties -----*****/
-@import                          "shared/colors.rasi"
+@import                          "shared/colors-kanagawa.rasi"
 @import                          "shared/fonts.rasi"
 
 * {
