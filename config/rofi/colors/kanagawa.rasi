@@ -1,0 +1,28 @@
+/**
+ *
+ * Kanagawa Wave 
+ * OR
+ * Kanagawa Wave - Lotus Light
+ * Rofi Color Scheme
+ *
+ **/
+
+* {
+    background:     #1F1F28FF;
+    background-alt: #2A2A37FF;
+    foreground:     #DCD7BAFF;
+
+    selected:       #7E9CD8FF;  /* Crystal Blue */
+    active:         #957FB8FF;  /* Oni Violet */
+    urgent:         #C34043FF;  /* Samurai Red */
+}
+
+// * {
+//     background:     #F2ECBCFF;
+//     background-alt: #E5DDB0FF;
+//     foreground:     #545464FF;
+//
+//     selected:       #4D699BFF;  /* Crystal Blue */
+//     active:         #624C83FF;  /* Oni Violet */
+//     urgent:         #C84053FF;  /* Red */
+// }

@@ -98,7 +98,7 @@ $reboot)
   run_cmd --reboot
   ;;
 $lock)
-  kitty -e swaylock
+  swaylock
   # if [[ -x '/usr/bin/betterlockscreen' ]]; then
   #   betterlockscreen -l
   # elif [[ -x '/usr/bin/i3lock' ]]; then
